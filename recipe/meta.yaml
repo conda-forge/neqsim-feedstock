@@ -10,7 +10,7 @@ source:
   sha256: d2bf4f52f55b0f6ca2e113c6a4cd11b636d6a6cb23dcfded05c9decfdd8b61e8
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
@@ -21,7 +21,7 @@ requirements:
     - uv-build >=0.11.18,<0.12.0
   run:
     - python >={{ python_min }}
-    - jpype1 >=1.7.0,<2.0.0
+    - jpype1 >=1.8.1,<2.0.0
     - numpy >1.25.2
     - pandas >=2.0.3,<4.0.0
     - openjdk >=17
