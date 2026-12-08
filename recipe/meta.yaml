@@ -1,5 +1,5 @@
 {% set name = "neqsim" %}
-{% set version = "3.30.0" %}
+{% set version = "3.30.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: d2bf4f52f55b0f6ca2e113c6a4cd11b636d6a6cb23dcfded05c9decfdd8b61e8
+  sha256: 8eb2b7618a1a6893ca4fdb8b5de398fc1371ba69fe4ae9d48c09f5170e203484
 
 build:
   number: 0
